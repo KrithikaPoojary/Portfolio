@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Krithika Poojary</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header>
+    <nav>
+      <div class="logo">KP</div>
+      <ul>
+        <li><a href="#home">HOME</a></li>
+        <li><a href="#about">ABOUT</a></li>
+        <li><a href="#skills">SKILLS</a></li>
+        <li><a href="#projects">PROJECTS</a></li>
+        <li><a href="#contact">CONTACT</a></li>
+      </ul>
+
+      <!-- 🌗 Theme Toggle Switch -->
+      <div class="theme-switch">
+        <input type="checkbox" id="toggle-theme" />
+        <label for="toggle-theme" class="switch-label">
+          <span class="sun">☀️</span>
+          <span class="moon">🌙</span>
+        </label>
+      </div>
+    </nav>
+
+    <section id="home" class="section home">
+      <div class="centered-home">
+        <div class="photo">
+          <img src="Krithikaa.jpeg" alt="Krithika Poojary" />
+        </div>
+        <h1>Hi! I am Krithika Poojary</h1>
+        <h2>WEB DEVELOPER</h2>
+        <p>TURNING LOGIC INTO LIVING INTERFACES</p>
+        <a href="#contact" class="btn">Hire Me</a>
+        <a href="ResumeKrithikaaP.pdf" class="btn" download>Resume</a>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <h2>About</h2>
+      <p>
+        Welcome to my digital space. I'm <span class="highlight-name">Krithika Poojary</span>, dedicated to showcasing
+        expertise in Web Design and Development.
+        I'm always open to new opportunities, collaborations, and conversations. Let's create something extraordinary
+        together!
+      </p>
+    </section>
+
+
+    <section id="skills" class="section">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <span>HTML</span><span>CSS</span><span>JavaScript</span><span>React.js</span>
+        <span>Node.js</span><span>MongoDB</span><span>SQL</span>
+        <span>Python</span><span>TensorFlow</span><span>Keras</span><span>Git</span>
+        <span>Flask</span><span>OpenCV</span><span>MediaPipe</span><span>Power BI</span>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <h2>Latest Projects</h2>
+      <div class="project-card">
+        <h3>Real-Time Hand Sign Language Recognition</h3>
+        <p>Built a real-time system using CNN, MediaPipe, and Flask to recognize hand gestures via webcam.</p>
+        <div class="buttons">
+          <a href="#" class="btn">View Web</a>
+          <a href="#" class="btn">Source Code</a>
+        </div>
+      </div>
+      <div class="project-card">
+        <h3>HireHub - Online Job Portal</h3>
+        <p>Developed a job portal with resume upload, job posting, and user management using MongoDB and JavaScript.</p>
+        <div class="buttons">
+          <a href="#" class="btn">View Web</a>
+          <a href="#" class="btn">Source Code</a>
+        </div>
+      </div>
+      <div class="project-card">
+        <h3>Movie Reviewer Platform</h3>
+        <p>Created a dynamic platform for movie reviews using Flask, SQL, and interactive UI design.</p>
+        <div class="buttons">
+          <a href="#" class="btn">View Web</a>
+          <a href="#" class="btn">Source Code</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <h2>Contact</h2>
+      <div class="contact-info">
+        <p><strong>Location:</strong> Mangalore, Karnataka, India</p>
+        <p><strong>Email:</strong> <a href="mailto:krithikapoojary2004@gmail.com">krithikapoojary2004@gmail.com</a></p>
+        <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/krithikap24" target="_blank">krithikap24</a>
+        </p>
+      </div>
+      <form class="feedback-form">
+        <input type="text" placeholder="Name" required />
+        <input type="email" placeholder="Email" required />
+        <textarea placeholder="Description" required></textarea>
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+
+    <footer>
+      <p>© 2025 Krithika Poojary</p>
+    </footer>
+    <script>
+      const toggle = document.getElementById('toggle-theme');
+      const body = document.body;
+
+      // Load saved theme
+      if (localStorage.getItem('theme') === 'dark') {
+        body.classList.add('dark-mode');
+        toggle.checked = true;
+      }
+
+      toggle.addEventListener('change', () => {
+        body.classList.toggle('dark-mode');
+        const isDark = body.classList.contains('dark-mode');
+        localStorage.setItem('theme', isDark ? 'dark' : 'light');
+      });
+    </script>
+</body>
+
+</html>
