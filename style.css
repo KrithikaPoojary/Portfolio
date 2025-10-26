@@ -38,6 +38,8 @@ nav ul {
   list-style: none;
   display: flex;
   gap: 1.5rem;
+   margin-left: auto; /* This moves the nav items to the right */
+  margin-right: 2rem; /* Adds space from the right edge */
 }
 
 nav a {
