@@ -22,14 +22,7 @@
         <li><a href="#contact">CONTACT</a></li>
       </ul>
 
-      <!-- 🌗 Theme Toggle Switch -->
-      <div class="theme-switch">
-        <input type="checkbox" id="toggle-theme" />
-        <label for="toggle-theme" class="switch-label">
-          <span class="sun">☀️</span>
-          <span class="moon">🌙</span>
-        </label>
-      </div>
+      
     </nav>
 
     <section id="home" class="section home">
@@ -37,9 +30,9 @@
         <div class="photo">
           <img src="Krithikaa.jpeg" alt="Krithika Poojary" />
         </div>
-        <h1>Hi! I am Krithika Poojary</h1>
-        <h2>WEB DEVELOPER</h2>
-        <p>TURNING LOGIC INTO LIVING INTERFACES</p>
+<h1><span class="gradient-name">Hi! I am Krithika Poojary</span></h1>        
+  <h2>WEB DEVELOPER</h2>
+       <p><span class="tagline">Turning Logic Into Living Interfaces</span></p>
         <a href="#contact" class="btn">Hire Me</a>
         <a href="ResumeKrithikaaP.pdf" class="btn" download>Resume</a>
       </div>
@@ -113,22 +106,6 @@
     <footer>
       <p>© 2025 Krithika Poojary</p>
     </footer>
-    <script>
-      const toggle = document.getElementById('toggle-theme');
-      const body = document.body;
-
-      // Load saved theme
-      if (localStorage.getItem('theme') === 'dark') {
-        body.classList.add('dark-mode');
-        toggle.checked = true;
-      }
-
-      toggle.addEventListener('change', () => {
-        body.classList.toggle('dark-mode');
-        const isDark = body.classList.contains('dark-mode');
-        localStorage.setItem('theme', isDark ? 'dark' : 'light');
-      });
-    </script>
 </body>
 
 </html>

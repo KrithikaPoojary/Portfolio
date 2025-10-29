@@ -1,5 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
 
+
 * {
   margin: 0;
   padding: 0;
@@ -26,33 +27,52 @@ nav {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  font-family: 'IBM Plex Mono', monospace; /* or any preferred font */
+   flex-wrap: nowrap; /* prevents wrapping */
+  gap: 2rem; /* optional: spacing between logo, links, etc. */
+
 }
 
 .logo {
-  font-weight: 600;
-  font-size: 1.5rem;
-  color: #333;
+  font-size: 3.5rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #0077ff, #ff69b4);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+
 }
 
 nav ul {
   list-style: none;
   display: flex;
   gap: 1.5rem;
-   margin-left: auto; /* This moves the nav items to the right */
-  margin-right: 2rem; /* Adds space from the right edge */
+  flex-wrap: nowrap;
+
 }
 
 nav a {
+  font-size: 1.8rem;
+  font-weight: 600;
+  font-family: 'IBM Plex Mono', monospace;
+  background: linear-gradient(135deg, #0077ff, #ff69b4);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
   text-decoration: none;
-  color: #333;
-  font-weight: 500;
-  transition: color 0.3s ease;
+  transition: transform 0.3s ease;
 }
 
 nav a:hover {
   color: #0077ff;
 }
-
+.tagline {
+  font-size: 1.4rem; /* Increase this value as needed */
+  font-weight: 500;
+  color: #555;
+}
 .section {
   padding: 4rem 2rem;
   max-width: 1000px;
@@ -62,7 +82,8 @@ nav a:hover {
 h2 {
   font-size: 2rem;
   margin-bottom: 1rem;
-  color: #0077ff;
+
+  
 }
 
 .centered-home {
@@ -71,8 +92,8 @@ h2 {
 }
 
 .centered-home .photo img {
-  width: 200px;
-  height: 200px;
+  width: 350px;
+  height: 350px;
   border-radius: 50%;
   object-fit: cover;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
@@ -246,27 +267,12 @@ footer {
   transform: rotate(20deg);
 }
 
-/* Theme Variables */
-:root {
-  --bg-color: #fdfdfd;
-  --text-color: #333;
-  --card-bg: #f9f9f9;
-  --accent-color: #0077ff;
-}
-
 body {
   background-color: var(--bg-color);
   color: var(--text-color);
   transition: background-color 0.3s ease, color 0.3s ease;
 }
 
-/* Dark Mode Overrides */
-body.dark-mode {
-  --bg-color: #121212;
-  --text-color: #f0f0f0;
-  --card-bg: #1e1e1e;
-  --accent-color: #20b2aa;
-}
 
 /* Apply theme variables to components */
 .section,
@@ -278,49 +284,11 @@ body.dark-mode {
   color: var(--text-color);
 }
 
-/* Toggle Switch Styling */
-.theme-switch {
-  display: flex;
-  align-items: center;
-  margin-left: 1rem;
-}
 
-.theme-switch input {
-  display: none;
-}
 
-.switch-label {
-  display: flex;
-  align-items: center;
-  gap: 0.3rem;
-  background: var(--card-bg);
-  padding: 0.4rem 0.8rem;
-  border-radius: 20px;
-  cursor: pointer;
-  transition: background 0.3s ease;
-}
 
-.switch-label .sun,
-.switch-label .moon {
-  font-size: 1.2rem;
-  transition: opacity 0.3s ease;
-}
 
-body.dark-mode .sun {
-  opacity: 0.3;
-}
 
-body.dark-mode .moon {
-  opacity: 1;
-}
-
-.sun {
-  opacity: 1;
-}
-
-.moon {
-  opacity: 0.3;
-}
 
 .project-card {
   background-color: var(--card-bg);
@@ -338,4 +306,11 @@ body.dark-mode .moon {
 
 .project-card p {
   color: var(--text-color);
+}
+
+.gradient-name {
+background: linear-gradient(90deg, #0077ff, #ff69b4);  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+  font-weight: 700;
 }
