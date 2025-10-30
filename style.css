@@ -105,28 +105,52 @@ h2 {
   margin-bottom: 0.5rem;
 }
 
-
+.centered-home h2 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #000; /* solid black */
+  font-family: 'IBM Plex Mono', monospace;
+}
 .centered-home p {
   font-size: 1rem;
   margin-bottom: 1rem;
   color: #555;
 }
+h1,
+h2,
+.section h2 {
+  font-size: 2rem;
+  font-weight: 600;
+  font-family: 'IBM Plex Mono', monospace;
+  background: linear-gradient(135deg, #0077ff, #ff69b4);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
 
 .btn {
   display: inline-block;
   margin-top: 1rem;
-  padding: 0.6rem 1.2rem;
-  background-color: #0077ff;
+  padding: 0.6rem 1.4rem;
+  background: linear-gradient(135deg, #ff7e5f, #feb47b); /* fresh gradient */
   color: #fff;
   text-decoration: none;
-  border-radius: 5px;
-  font-weight: 500;
-  transition: background-color 0.3s ease;
+  border-radius: 6px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 1.1rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: background 0.3s ease, transform 0.3s ease;
 }
 
 .btn:hover {
-  background-color: #005fcc;
+  background: linear-gradient(135deg, #ff6a4d, #fd9f6b);
+  transform: scale(1.05);
 }
+
 
 .skills-grid {
   display: grid;
@@ -313,4 +337,12 @@ background: linear-gradient(90deg, #0077ff, #ff69b4);  -webkit-text-fill-color: 
   background-clip: text;
   color: transparent;
   font-weight: 700;
+}
+
+
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 2.5rem; /* Adjust spacing between buttons */
+  margin-top: 1rem;
 }
